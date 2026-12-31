@@ -1,0 +1,6 @@
+# Admin pages under /coc/admin/ carry a "noindex" tag, so they stay crawlable
+# here: blocking them would stop search engines from seeing that tag.
+# Their assets (room photos, CMS config) are kept out of search entirely.
+User-agent: *
+Disallow: /coc/admin/rooms/
+Disallow: /coc/admin/config.yml
